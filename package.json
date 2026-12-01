@@ -1,0 +1,16 @@
+{
+  "name": "financial-reconciliation-api",
+  "version": "1.0.0",
+  "description": "Motor y API REST para conciliacion financiera y auditoria de transferencias",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["nodejs", "express", "finance", "reconciliation", "api", "analytics"],
+  "author": "Luis Martinez",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
